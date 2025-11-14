@@ -5,28 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="394f1dfa-e2f9-4556-98a2-94377169efac" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BigData_practices.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr1_pyrhon_base/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr1_pyrhon_base/prac1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr1_pyrhon_base/prac1_1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr1_pyrhon_base/prac1_3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr1_pyrhon_base/prac1_4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/CO2_Emissions_Canada.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/task1-3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/task4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/task5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/task6.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr2_visualization/task7.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr3_statistics/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr3_statistics/task1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr3_statistics/task2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pr3_statistics/task3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/insurance.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/task1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/task2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/task3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/task4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/task5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/CO2_Emissions_Canada.csv" beforeDir="false" afterPath="$PROJECT_DIR$/pr4_Correlation_LinearRegression_AnalysisOfVariance/CO2_Emissions_Canada.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/task1.py" beforeDir="false" afterPath="$PROJECT_DIR$/pr3_statistics/task1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/task2.py" beforeDir="false" afterPath="$PROJECT_DIR$/pr3_statistics/task2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/task3.py" beforeDir="false" afterPath="$PROJECT_DIR$/pr3_statistics/task3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/task4.py" beforeDir="false" afterPath="$PROJECT_DIR$/pr3_statistics/task4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/task5.py" beforeDir="false" afterPath="$PROJECT_DIR$/pr3_statistics/task5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pr3_statistics/task6.py" beforeDir="false" afterPath="$PROJECT_DIR$/pr3_statistics/task6.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,6 +53,7 @@
     "Python.prac1_3.executor": "Run",
     "Python.prac1_4.executor": "Run",
     "Python.task1.executor": "Run",
+    "Python.task2.executor": "Run",
     "Python.task3.executor": "Run",
     "Python.task4.executor": "Run",
     "Python.task5.executor": "Run",
@@ -77,6 +71,7 @@
       <recent name="C:\Users\sunny-coast\PycharmProjects\BigData_practices\pr3_statistics" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\sunny-coast\PycharmProjects\BigData_practices\pr4_Correlation_LinearRegression_AnalysisOfVariance" />
       <recent name="C:\Users\sunny-coast\PycharmProjects\BigData_practices\pr2_visualization" />
       <recent name="C:\Users\sunny-coast\PycharmProjects\BigData_practices" />
       <recent name="C:\Users\sunny-coast\PycharmProjects\BigData_practices\prac1" />

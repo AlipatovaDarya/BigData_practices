@@ -1,7 +1,8 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-data = pd.read_csv('CO2_Emissions_Canada.csv')
+data = pd.read_csv(
+    '../pr4_Correlation_LinearRegression_AnalysisOfVariance/CO2_Emissions_Canada.csv')
 parameters = ['Fuel Consumption Comb (L/100 km)', 'Fuel Consumption City (L/100 km)', 'Fuel Consumption Hwy (L/100 km)']
 parameter_titles = ['Общий расход топлива (л/100 км)', 'Расход топлива в городе (л/100 км)', 'Расход топлива на трассе (л/100 км)']
 colors = ['crimson', 'blue', 'green']

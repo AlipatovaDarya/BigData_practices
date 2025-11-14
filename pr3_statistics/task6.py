@@ -4,7 +4,8 @@ import time
 from sklearn.preprocessing import StandardScaler
 import umap
 
-data = pd.read_csv('CO2_Emissions_Canada.csv')
+data = pd.read_csv(
+    '../pr4_Correlation_LinearRegression_AnalysisOfVariance/CO2_Emissions_Canada.csv')
 
 numerical_features = [
     'Engine Size(L)', 'Cylinders',

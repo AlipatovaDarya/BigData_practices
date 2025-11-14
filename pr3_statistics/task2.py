@@ -1,7 +1,8 @@
 import plotly.graph_objs as go
 import pandas as pd
 
-data = pd.read_csv('CO2_Emissions_Canada.csv')
+data = pd.read_csv(
+  '../pr4_Correlation_LinearRegression_AnalysisOfVariance/CO2_Emissions_Canada.csv')
 grouped_data = data.groupby('Vehicle Class')['CO2 Emissions(g/km)'].mean().reset_index()
 
 fig = go.Figure()

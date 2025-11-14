@@ -1,7 +1,8 @@
 import plotly.graph_objs as go
 import pandas as pd
 
-data = pd.read_csv('CO2_Emissions_Canada.csv')
+data = pd.read_csv(
+    '../pr4_Correlation_LinearRegression_AnalysisOfVariance/CO2_Emissions_Canada.csv')
 all_classes = data.groupby('Vehicle Class')['CO2 Emissions(g/km)'].mean()
 top10 = all_classes.nlargest(10)
 others_classes = all_classes[~all_classes.index.isin(top10.index)]

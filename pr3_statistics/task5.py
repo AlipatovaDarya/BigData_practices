@@ -4,7 +4,8 @@ from sklearn.manifold import TSNE
 from sklearn.preprocessing import StandardScaler
 import time
 
-data = pd.read_csv('CO2_Emissions_Canada.csv')
+data = pd.read_csv(
+    '../pr4_Correlation_LinearRegression_AnalysisOfVariance/CO2_Emissions_Canada.csv')
 
 numerical_features = [
     'Engine Size(L)',
